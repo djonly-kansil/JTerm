@@ -24,6 +24,9 @@ jobs:
           java-version: "21"
           cache: gradle
 
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Ensure debug.keystore exists
         run: |
           if [ ! -f debug.keystore ]; then
@@ -71,6 +74,9 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: gradle
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
 
       - name: Verify release signing secrets
         env:
