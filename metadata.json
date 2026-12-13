@@ -1,0 +1,6 @@
+{
+  "name": "DroidShell",
+  "description": "Standalone Android Wireless ADB terminal with mDNS auto-discovery, SPAKE2 pairing, interactive shell, and command history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
